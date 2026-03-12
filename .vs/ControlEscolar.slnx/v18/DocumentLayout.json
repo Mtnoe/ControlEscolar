@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formsinicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formsinicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formsalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formsalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formsalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formsalumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formmaterias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|c:\\users\\noema\\desktop\\octavo semestre\\modelos calidad y mejora continua en desarrollo softwar\\controlescolar\\controlescolar\\usuarios\\formsinicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A438CF75-880D-4C55-3849-945CE4342457}|ControlEscolar\\ControlEscolar.csproj|solutionrelative:controlescolar\\usuarios\\formsinicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Form1.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\Form1.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:21:55.408Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormsInicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsInicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormsInicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:31:31.872Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormsAlumnos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsAlumnos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormsAlumnos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:31:24.117Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormMaterias.cs",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:24:08.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Maestro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Maestro.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\Maestro.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Maestro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\Maestro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:18:08.414Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Maestro.cs",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Maestro.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\Maestro.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\Maestro.cs",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\Maestro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:17:47.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormsInicio.cs",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormsInicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:18:04.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormsAlumnos.cs",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormsAlumnos.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:17:13.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormMaterias.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "RelativeDocumentMoniker": "ControlEscolar\\Usuarios\\FormMaterias.cs",
+              "ToolTip": "C:\\Users\\noema\\Desktop\\Octavo Semestre\\MODELOS CALIDAD Y MEJORA CONTINUA EN DESARROLLO SOFTWAR\\ControlEscolar\\ControlEscolar\\Usuarios\\FormMaterias.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlEscolar\\Usuarios\\FormMaterias.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:16:00.941Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
